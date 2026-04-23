@@ -1,0 +1,359 @@
+{
+  "header": {
+    "logo": "ClinicOS",
+    "signIn": "Sign In",
+    "watchDemo": "Watch 2-min Demo",
+    "language": "Language"
+  },
+  "hero": {
+    "badge": "Built specifically for small clinics in Bangladesh",
+    "title": "Stop Losing Money in Your Clinic",
+    "subtitle": "Clinics lose ৳30K-৳50K/month due to missed billing. Manage patients, appointments & billing automatically",
+    "benefits": {
+      "autoBilling": "Auto billing",
+      "digitalPayments": "bKash/Nagad support",
+      "easyToUse": "No computer skills needed"
+    },
+    "ctaPrimary": "Watch 2-Min Demo",
+    "ctaSecondary": "Watch Flow",
+    "workflow": {
+      "registration": {
+        "label": "Patient Registration",
+        "popup": "Add patient details in 30 seconds",
+        "desc": "Capture name, age, contact, and medical history effortlessly"
+      },
+      "appointment": {
+        "label": "Appointment Scheduled",
+        "popup": "Book date & time instantly",
+        "desc": "Set reminders to reduce no-shows and fill your schedule"
+      },
+      "consultation": {
+        "label": "Doctor Consultation",
+        "popup": "View full patient history",
+        "desc": "Doctors can access past visits, medications, and notes in one click"
+      },
+      "billing": {
+        "label": "Bill Generated",
+        "popup": "Auto-calculate total bill",
+        "desc": "System generates bill based on consultation and medicines, no manual math needed"
+      },
+      "payment": {
+        "label": "Payment Complete",
+        "popup": "Accept cash, bKash, or Nagad",
+        "desc": "Generate digital receipts and track payments without hassle"
+      }
+    },
+    "stats": {
+      "revenueLabel": "Today's Revenue",
+      "revenueAmount": "৳12,450",
+      "unpaidLabel": "Unpaid Bills",
+      "unpaidCount": "3"
+    },
+    "video": {
+      "close": "Close video",
+      "title": "ClinicOS flow video"
+    }
+  },
+  "clinicLossCalculator": {
+    "title": "See What You're Losing Every Month",
+    "subtitle": "Estimate your missed income and wasted time",
+    "fields": {
+      "patientsPerDay": "Patients per day",
+      "avgFee": "Average fee per patient (BDT)",
+      "missedBillingPercent": "Missed billing percentage: {{value}}%",
+      "timePerPatient": "Time spent per patient (minutes)"
+    },
+    "warning": {
+      "label": "Warning",
+      "message": "At this rate, your clinic could lose ৳{{amount}} every year."
+    },
+    "metrics": {
+      "moneyLossLabel": "Money Loss",
+      "moneyLossValue": "৳{{amount}} / month",
+      "timeWasteLabel": "Time Waste",
+      "timeWasteValue": "{{hours}} hours / month"
+    },
+    "footer": "That adds up to about {{hours}} hours wasted every year without a proper system.",
+    "cta": "Stop This Loss with ClinicOS"
+  },
+  "whatHappens": {
+    "badge": "How your clinic runs",
+    "title": "How Your Clinic Actually Runs with ClinicOS",
+    "subtitle": "Every role works in the same flow, without extra back and forth.",
+    "cards": {
+      "reception": {
+        "role": "Reception",
+        "title": "Front desk stays smooth",
+        "note": "No confusion",
+        "tasks": [
+          "Patient register in seconds",
+          "Auto manage appointments",
+          "Payment collect",
+          "Prescription print"
+        ]
+      },
+      "doctor": {
+        "role": "Doctor",
+        "title": "Doctor stays with patients",
+        "note": "No paperwork",
+        "tasks": [
+          "Calendar/List view of appointments",
+          "Digital prescription fast",
+          "Medicine select from system list",
+          "Referral send"
+        ]
+      },
+      "billing": {
+        "role": "Billing",
+        "title": "Billing stays accurate",
+        "note": "No missed income",
+        "tasks": [
+          "Bill auto-create",
+          "Cash or digital pay",
+          "Transaction record",
+          "No manual calculation errors"
+        ]
+      },
+      "admin": {
+        "role": "Admin",
+        "title": "Owner sees everything",
+        "note": "Full control",
+        "tasks": [
+          "Add/edit doctors",
+          "Add/edit staff",
+          "Track patients",
+          "View reports anytime",
+          "Manage from one place"
+        ]
+      }
+    },
+    "flow": {
+      "label": "Clinic flow",
+      "steps": [
+        "A patient walks in",
+        "Reception register",
+        "Doctor treats",
+        "Billing generates invoice",
+        "Payment recorded",
+        "SMS reminder goes out"
+      ]
+    }
+  },
+  "revenueDashboard": {
+    "title": "Track Every Taka",
+    "subtitle": "Real-time revenue tracking and financial insights",
+    "cards": {
+      "earnings": {
+        "label": "Today's Earnings",
+        "amount": "৳12,450",
+        "growth": "+15%",
+        "footer": "15 patients today"
+      },
+      "pending": {
+        "label": "Pending Payments",
+        "amount": "৳3,200",
+        "items": [
+          {
+            "name": "Rashid Ahmed",
+            "amount": "৳1,500"
+          },
+          {
+            "name": "Fatima Khan",
+            "amount": "৳1,700"
+          }
+        ]
+      },
+      "monthly": {
+        "label": "This Month",
+        "amount": "৳2,85,000",
+        "items": [
+          {
+            "label": "Consultations",
+            "amount": "৳1,85,000"
+          },
+          {
+            "label": "Medicines",
+            "amount": "৳1,00,000"
+          }
+        ]
+      }
+    },
+    "paymentBreakdown": {
+      "title": "Payment Breakdown",
+      "methods": {
+        "cash": {
+          "label": "Cash",
+          "amount": "৳8,200"
+        },
+        "bkash": {
+          "label": "bKash",
+          "amount": "৳3,250"
+        },
+        "nagad": {
+          "label": "Nagad",
+          "amount": "৳1,000"
+        }
+      }
+    }
+  },
+  "roleBased": {
+    "title": "Perfect For Every Role",
+    "subtitle": "Designed for everyone in your clinic",
+    "roles": {
+      "doctor": {
+        "title": "Doctor",
+        "description": "Focus on patients, not paperwork",
+        "features": [
+          "Patient history at a glance",
+          "Quick prescription",
+          "Treatment tracking"
+        ]
+      },
+      "receptionist": {
+        "title": "Receptionist",
+        "description": "Fast booking and billing",
+        "features": [
+          "Quick patient registration",
+          "Easy appointment scheduling",
+          "Instant bill generation"
+        ]
+      },
+      "admin": {
+        "title": "Admin",
+        "description": "Full control and insights",
+        "features": [
+          "Revenue reports",
+          "Staff management",
+          "Complete clinic overview"
+        ]
+      }
+    }
+  },
+  "trust": {
+    "badge": "Built for Bangladesh",
+    "title": "Your patients already pay this way.",
+    "subtitle": "We support the most popular payment methods in Bangladesh, so your patients can pay in the way they're already familiar with.",
+    "security": {
+      "title": "Secure, fast, reliable",
+      "description": "All payments stay protected with industry-standard encryption."
+    },
+    "logos": {
+      "replaceWithLogoImage": "Replace with logo image",
+      "logoAlt": "{{name}} logo"
+    }
+  },
+  "testimonials": {
+    "badge": "Success Stories",
+    "title": "Real Experiences, Real Results",
+    "subtitle": "Hear from healthcare professionals who have transformed their practices with ClinicOS",
+    "items": [
+      {
+        "name": "Dr. Md. Rahman Khan",
+        "role": "General Physician, Dhaka Medical College Hospital",
+        "quote": "ClinicOS has completely transformed how I manage my practice. Before implementing this system, I was spending 4-5 hours daily on paperwork, patient record management, and billing. Now, everything is automated and accessible from my phone. The patient appointment system has reduced no-shows by 70%, and the digital prescription feature has made my workflow so much smoother. My patients love the SMS reminders and online booking system."
+      },
+      {
+        "name": "Mrs. Fatema Begum",
+        "role": "Clinic Owner, Chittagong Family Health Center",
+        "quote": "As a clinic owner managing multiple doctors and staff, ClinicOS has been a game-changer for my business. I used to struggle with tracking payments, managing inventory, and coordinating between different departments."
+      }
+    ]
+  },
+  "pricing": {
+    "title": "Simple, Transparent Pricing",
+    "subtitle": "No hidden costs. Cancel anytime.",
+    "cta": "Start Now",
+    "plans": {
+      "monthly": {
+        "title": "Monthly",
+        "price": "৳2,500",
+        "period": "per month",
+        "features": [
+          "Unlimited patients",
+          "Unlimited appointments",
+          "bKash/Nagad integration",
+          "Basic reports",
+          "Phone support"
+        ]
+      },
+      "yearly": {
+        "title": "Yearly",
+        "price": "৳25,000",
+        "period": "per year",
+        "badge": "Save 17%",
+        "features": [
+          "Everything in Monthly",
+          "Save ৳5,000 per year",
+          "Priority support",
+          "Advanced reports",
+          "Free updates"
+        ]
+      }
+    }
+  },
+  "finalCta": {
+    "title": "Every day without ClinicOS = lost income",
+    "subtitle": "Join 500+ clinics already using ClinicOS",
+    "primary": "Stop Losing Money Today",
+    "secondary": "WhatsApp Us"
+  },
+  "faq": {
+    "title": "Common Questions",
+    "items": [
+      {
+        "question": "Do I need computer skills?",
+        "answer": "No! ClinicOS is designed for everyone. If you can use a smartphone, you can use ClinicOS. We provide free training and support."
+      },
+      {
+        "question": "Can I use it on mobile?",
+        "answer": "Yes! ClinicOS works on any device - computer, tablet, or smartphone. Access your clinic data anywhere, anytime."
+      },
+      {
+        "question": "Is my data safe?",
+        "answer": "Absolutely! We use bank-level security. Your data is encrypted and backed up daily. Only you can access your clinic information."
+      },
+      {
+        "question": "How long does setup take?",
+        "answer": "Most clinics are up and running in less than 30 minutes. We provide free setup assistance and training for your staff."
+      }
+    ]
+  },
+  "contact": {
+    "badge": "Contact Us",
+    "title": "Let's set up a smoother clinic experience",
+    "subtitle": "Whether you want a live demo, pricing details, or help choosing the right setup, our team is ready to guide you.",
+    "primary": "Book a Free Demo",
+    "secondary": "Talk to Sales",
+    "cards": {
+      "call": {
+        "title": "Call Our Team",
+        "detail": "+880 1XXX-XXXXXX",
+        "subtitle": "Talk to us about demos, pricing, and onboarding."
+      },
+      "whatsapp": {
+        "title": "WhatsApp Support",
+        "detail": "Instant response during business hours",
+        "subtitle": "Quick answers for busy clinic owners and front desk staff."
+      },
+      "email": {
+        "title": "Email Us",
+        "detail": "support@clinicos.com",
+        "subtitle": "Send your questions and we will follow up with details."
+      },
+      "office": {
+        "title": "Visit Our Office",
+        "detail": "Dhaka, Bangladesh",
+        "subtitle": "Meet the team and see how ClinicOS works in person."
+      }
+    }
+  },
+  "footer": {
+    "description": "Modern clinic management for Bangladesh",
+    "contact": "Contact",
+    "whatsapp": "WhatsApp Support",
+    "email": "Email",
+    "address": "Address",
+    "location": "Dhaka, Bangladesh",
+    "copyright": "© 2026 ClinicOS. All rights reserved."
+  }
+}

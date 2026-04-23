@@ -1,0 +1,14 @@
+export { default as HeroSection } from './HeroSection';
+export { default as FeaturedSection } from './FeaturedSection';
+export { default as ProblemsSolutionsSection } from './ProblemsSolutionsSection';
+export { default as ClinicLossCalculatorSection } from './ClinicLossCalculatorSection';
+export { default as WhatHappensSection } from './WhatHappensSection';
+export { default as RevenueDashboardSection } from './RevenueDashboardSection';
+export { default as RoleBasedSection } from './RoleBasedSection';
+export { default as TrustSection } from './TrustSection';
+export { default as TestimonialsSection } from './TestimonialsSection';
+export { default as PricingSection } from './PricingSection';
+export { default as FinalCTASection } from './FinalCTASection';
+export { default as FAQSection } from './FAQSection';
+export { default as ContactUsSection } from './ContactUsSection';
+export { default as FooterSection } from './FooterSection';
